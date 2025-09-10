@@ -1,0 +1,14 @@
+{
+  "name": "coingeckomcp",
+  "id": "coingeckomcp",
+  "description": "A CoinGecko MCP that lets AI securely fetch real-time crypto prices, market charts",
+  "hubUrl": "https://api.osirislabs.xyz/v1",
+  "packageId": "8d5e3161-4b70-4f96-9d06-028b47533856",
+  "serviceClients": [],
+  "baseUrl": "http://localhost:3000",
+  "user": {
+    "name": "Om Baviskar",
+    "email": "ombaviskar1818@gmail.com",
+    "role": "publisher"
+  }
+}
